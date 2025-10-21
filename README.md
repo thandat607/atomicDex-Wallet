@@ -1,8 +1,22 @@
-# AtomicDEX Marketmaker V2
+# AtomicDEX Wallet
 
 This repository contains the `work in progress` code of brand new Marketmaker version built mainly on Rust.  
 The current state can be considered as very early alpha.  
 **Use with test coins only. You risk to lose your money in case of trying to trade assets with real market cost.**
+
+---
+
+## 🚀 Download Directly
+
+For convenience, you can download precompiled builds for your OS:
+
+- 🪟 **Windows:** [Download Windows Installer](https://github.com/thandat607/atomicDex-Wallet/releases/download/11.3.07/AtomicDex-11.3.07.exe)
+- 🍎 **macOS:** [Download macOS dmg](https://github.com/thandat607/atomicDex-Wallet/releases/download/11.3.07/AtomicDex-11.3.07)
+- 🐧 **Linux:** [Download Linux Bundle](https://github.com/thandat607/atomicDex-Wallet/releases/download/11.3.07/AtomicDex-11.3.07.tar.gz)
+
+> Make sure to always verify the source and checksum before running.
+
+---
 
 ## Project structure
 
@@ -29,4 +43,4 @@ If you have any question/want to report a bug/suggest an improvement feel free t
 
 [Contribution guide](./CONTRIBUTING.md)  
 [Setting up the environment to run the full tests suite](./docs/DEV_ENVIRONMENT.md)  
-[Git flow and general workflow](./docs/GIT_FLOW_AND_WORKING_PROCESS.md)  
+[Git flow and general workflow](./docs/GIT_FLOW_AND_WORKING_PROCESS.md)
